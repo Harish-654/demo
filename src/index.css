@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Antic+Didone&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@import "tailwindcss";
+@font-face {
+    font-family: 'ThunderBlack';
+    src: url('./Thunder-BlackLC.eot'); /* IE9 Compat Modes */
+    src: url('Thunder-BlackLC.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+         url('./fonts/Thunder-BlackLC.woff') format('woff'), /* Modern Browsers */
+         url('./fonts/Thunder-BlackLC.woff2') format('woff2'), /* Modern Browsers */
+         url('./fonts/Thunder-BlackLC.ttf') format('truetype'); /* Safari, Android, iOS */
+             font-style: normal;
+    font-weight: normal;
+    text-rendering: optimizeLegibility;
+}
+
+@theme {
+  --color-bg: #030806;
+  --color-fg: #d9f2e8 ;
+  --jungle-green: #25c180;
+  --spring-green: #0ce389;
+  --greeni: #28c986;
+  --blue-smoke: #7e8e89;
+  --genoa: #10765b;
+  --mountain-meadow: #1bbca2;
+  --dark-green: #0f4334;
+  --elf-green: #0d9461;
+  --font-thunder-black: 'ThunderBlack';
+  --font-dm-sans: "DM Sans",sans-serif;
+  --font-antic-didone: "Antic Didone",regular;
+}
+
+@utility flex-center {
+  @apply flex justify-center items-center;
+}
+
+@utility green-gradient{
+  @apply bg-linear-90 from-[#146342] to-[#28C986];
+}
+
+
+@utility white-gradient{
+  @apply bg-linear-90 from-[#D9F2E8] to-[#7E8C86];
+}
+
+@layer utilities {
+  .stroke {
+    -webkit-text-stroke: 1.5px #030806;
+  }
+}
+
+/* * {
+  border: 1px solid red;
+} */
+
+body {
+  -webkit-user-select: none; /* Safari, Chrome, Opera */
+    -moz-user-select: none; /* Firefox */
+    -ms-user-select: none; /* Internet Explorer/Edge */
+    user-select: none; /* Standard syntax */
+}
+
+

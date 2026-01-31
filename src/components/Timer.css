@@ -1,0 +1,42 @@
+.timer-section {
+  /* background-color: #25c977;  */ 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100dvh; /* Adjust height as needed */
+  width: 100%;
+}
+
+.timer-countdown-container {
+  display: flex;
+  gap: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.timer-time-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.timer-time-block .number {
+  font-size: 6em; /* Big white font */
+  line-height: 1;
+  /* color: black; */
+}
+
+.timer-time-block .label {
+  font-size: 1.5em;
+  margin-top: 5px;
+  /* color: black; */
+}
+
+@media (max-width: 1000px) {
+  .timer-section {
+    height: 100dvh;
+  }
+  .timer-countdown-container {
+    flex-direction: column;
+  }
+}
